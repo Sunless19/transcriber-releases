@@ -9,12 +9,19 @@ Desktop app for Windows that turns any **video or audio** into a **transcript wi
 
 ## Download
 
-Get the latest `Transcriber-vX.Y.Z-windows.zip` from **[Releases](../../releases/latest)**, extract it, and run `setup.bat` once (it downloads ~3 GB of AI libraries and adds a desktop shortcut).
+Get the latest release from **[Releases](../../releases/latest)**:
 
-**Requirements:** Windows 10/11 64-bit, ~8 GB disk. An NVIDIA GPU with 4 GB+ is recommended (CPU works, but slower).
+| File | What it is |
+|---|---|
+| **Transcriber-X.Y.Z-windows-setup.exe** | **Recommended.** Installer for your user (no admin rights), with shortcuts and a *Settings → Apps* entry. It downloads Python and the AI libraries (~3 GB) once. |
+| **Transcriber-X.Y.Z-windows-x64.zip** | Portable folder: extract it, run `setup.bat` once, then use the desktop shortcut. |
+
+**Requirements:** Windows 10/11 64-bit, ~8 GB disk. An NVIDIA GPU with 4 GB+ is recommended (CPU works, but slower). The first transcription downloads the Whisper model (~3 GB) once.
+
+`SHA256SUMS.txt` in each release lists the files' checksums.
 
 ## Notes
 
 Recording people may require their consent where you live. Please tell participants when you record a meeting.
 
-Third-party licenses: see `NOTICE.md` in the download. The speaker model is © pyannoteAI, CC BY 4.0.
+Third-party licenses: see `NOTICE.md`. The speaker model is © pyannoteAI, CC BY 4.0.
